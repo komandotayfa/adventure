@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="adventure/adventure.vcxproj" Id="52f12897-5e71-4568-addd-47a79cd36d08" />
+</Solution>

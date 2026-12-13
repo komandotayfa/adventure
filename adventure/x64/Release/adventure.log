@@ -1,0 +1,6 @@
+﻿  Kod üretiliyor
+  Previous IPDB not found, fall back to full compilation.
+C:\Projeler\adventure\adventure\main.cpp(236): warning C4715: 'next_room': tüm denetim yolları değer döndürmez
+  All 155 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Kodun üretilmesi tamamlandı
+  adventure.vcxproj -> C:\Projeler\adventure\x64\Release\adventure.exe

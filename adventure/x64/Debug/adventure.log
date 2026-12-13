@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Projeler\adventure\adventure\main.cpp(254,1): warning C4715: 'next_room': tüm denetim yolları değer döndürmez
+  adventure.vcxproj -> C:\Projeler\adventure\x64\Debug\adventure.exe
